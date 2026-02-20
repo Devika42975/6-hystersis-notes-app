@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Notes App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="app-header">
+      <div class="header-content">
+        <h1>📝 My Notes</h1>
+        <p class="subtitle">Keep your thoughts organized and accessible</p>
+      </div>
+      <div class="header-actions">
+        <input id="search-input" class="search" placeholder="🔍 Search notes..." />
+        <button id="clear-btn" class="clear-btn" title="Clear all notes">🗑️ Clear</button>
+      </div>
+    </header>
+
+    <div class="editor-section">
+      <div class="editor">
+        <textarea id="note-input" placeholder="✨ Write something amazing..."></textarea>
+        <div class="editor-actions">
+          <button id="add-btn" class="primary">💾 Save Note</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="notes" class="notes"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
